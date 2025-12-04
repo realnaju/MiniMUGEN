@@ -1,0 +1,121 @@
+@font-face {
+    font-family: 'SaiyanSans';
+    src: url('fonts/Saiyan-Sans.ttf') format('truetype');
+}
+
+h1 {
+    font-family: 'SaiyanSans', sans-serif;
+    font-size: 200px;
+    color: #ffcc00;
+    text-shadow: 3px 3px 0 #e63946;
+    margin-top: 100px;
+}
+
+body {
+    background-image: url(img/fon_DB.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+
+    nav {
+      background-color: rgba(8, 8, 8, 0.8);
+      padding: 10px 0;
+      position: fixed;
+      justify-self: anchor-center;
+      width: -webkit-fill-available;
+      z-index: 1000;
+    
+    }      
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #080808;
+    }
+
+    header {
+      background-color: rgba(255, 153, 0, 0);
+      padding: 20px;
+      color: #000;
+    }
+
+
+    section {
+      width: 75%; /* ocupa todo el ancho*/
+      min-width: 100vh; /*ocupa todo el alto de la ventana*/
+      display: flex; /*para centrar contenido*/
+      flex-direction: column;
+      justify-content: center;
+      margin: 100px auto;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.535); /* fondo oscuro*/
+      border-radius: 10px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      
+    }
+    img {
+      height: 200px;
+      width: 100px;
+    }
+    #galeria div {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 20px; /* espacio entre imágenes */
+      justify-items: center; /* centra cada imagen en su celda */
+}
+
+    .Personaje {
+      width: 150px; /* ancho fijo*/
+      height: 200px; /*alto fijo*/
+      object-fit:cover; /* recorta la imagen sin deformarse*/
+      border: 3px solid #ffcc00;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #ffcc00;
+      margin: 75px;
+      transition: all 0.3s ease;
+    }
+     
+    /* Efecto al pasar el mouse*/ 
+    .Personaje:hover {
+      transform: scale(1.1); /*se agranda un poco*/
+      box-shadow: 0 0 25px #ff3300, 0 0 40px #ffcc00; /* brilla más fuerte */
+      border-color: #ff3300; /* cambia el color del borde */
+    } 
+
+    button {
+      background: linear-gradient(to right, #ff9900, #ff3300);
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      color: rgb(12, 12, 12);
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 0 10px #ff3300;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+}
+
+
